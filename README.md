@@ -1,16 +1,38 @@
-## Hi there 👋
+# Good evening, I'm AzureAntenna12
 
-<!--
-**AzureAntenna12/AzureAntenna12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who big on hot sauce
 
-Here are some ideas to get you started:
+### Things I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CLI design
+- type systems
+
+### What I'm up to
+
+- 📍 Around Halifax, NS
+- 🔨 Building a data pipeline
+
+### Quick intro
+
+- 💬 Ask me about self-hosting
+- 🌱 Learning Malay and Portuguese
+- 🎯 Interested in CLI design and type systems
+- 🔭 Currently building a Rust rewrite of something
+
+### Random fact
+
+- ⚡ I read changelogs for fun.
+
+### Daily drivers
+
+- `Python & FastAPI`
+- `Python & Django`
+- `PHP`
+- `Haskell`
+- `SQL & PostgreSQL`
+
+### Spoken languages
+
+- Speaks Lithuanian
+
+_That's all for now — have a great day._
